@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mit Sensonita Portfolio</title>
+<meta name="description" content="Mit Sensonita – Junior Full-Stack Developer and UI designer in Phnom Penh. Flutter, React, Vue, Spring Boot, Laravel and Figma.">
+<meta name="theme-color" content="#0a0712">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Geist+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="bgfx" aria-hidden="true"></div>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+<canvas id="stars" aria-hidden="true"></canvas>
+<div class="nav">
+  <div class="bar">
+    <a class="logo" href="#home">Mit <b>Sensonita</b></a>
+    <nav class="links" id="links" aria-label="Main"><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#work">Work</a><a href="#projects">Projects</a><a href="#education">Education</a></nav>
+    <a class="btn a" href="#contact">Let's talk</a>
+    <button class="menu" id="menu" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+  </div>
+</div>
+
+<header id="home" class="wrap">
+  <div class="hero">
+    <div>
+      <div class="open"><i></i>Available for new opportunities</div>
+      <h1 class="name">Mit<br><span>Sensonita</span></h1>
+      <div class="role" aria-live="polite">I'm a <b id="typed">Junior Full-Stack Developer</b><span class="cur"></span></div>
+      <p class="lede">Junior Developer with hands-on experience at Otres Technologies. I research and design screens in Figma, then build them for the web and mobile with React, Vue and Flutter, on Spring Boot and Laravel backends.</p>
+      <div class="btns"><a class="btn p" href="#work">View my work</a><a class="btn g" href="#contact">Get in touch</a></div>
+      <div class="facts">
+        <div><b data-count="6" data-suf=" mo">6 mo</b><span>Intern to Junior Developer</span></div>
+        <div><b data-count="3">3</b><span>Full-stack projects</span></div>
+        <div><b data-count="6">6</b><span>UI clones on GitHub</span></div>
+      </div>
+    </div>
+    <div class="photo">
+      <figure class="card">
+        <img src="images/hero.webp" alt="Mit Sensonita portrait">
+      </figure>
+    </div></div>
+  </div>
+  <div class="socials" id="socials"></div>
+</header>
+
+<div class="marq" aria-label="Technologies I use"><div class="track" id="track"></div></div>
+
+<main class="wrap">
+  <section id="about">
+    <div class="about">
+      <div>
+        <p class="k">01 / About</p>
+        <h2>A developer with a <span>designer's eye</span></h2>
+        <p>I'm a Year 3 Information Technology student at BELTEI International University. I worked at Otres Technologies as a Junior Developer, after being promoted from a six-month software developer internship.</p>
+        <p>I like owning a feature from start to finish: studying how great apps solve the problem, planning the flow, designing it in Figma, building it, and testing it before release. I also oversaw the mobile team's work on the Personal Assistant app.</p>
+      </div>
+      <div class="aside">
+      <figure class="snap"><img src="images/about.webp" alt="Mit Sensonita smiling" loading="lazy"></figure>
+      <div class="stats">
+        <div class="stat"><b>Junior Developer</b><span>Otres Technologies</span></div>
+        <div class="stat"><b>Year 3</b><span>BELTEI International University</span></div>
+        <div class="stat"><b>Web &amp; mobile</b><span>Plus UI design in Figma</span></div>
+        <div class="stat"><b>Phnom Penh</b><span>Cambodia</span></div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <p class="k">02 / Experience</p>
+    <h2>Where I've <span>worked</span></h2>
+    <p class="sub">From intern to Junior Developer at the same company in six months.</p>
+    <div class="xp">
+      <article class="job cur">
+        <div class="when"><b>Aug 2026</b>Full time</div>
+        <div>
+          <h3>Junior Developer</h3>
+          <div class="co">Otres Technologies</div>
+          <ul>
+            <li>Built the Kaifinn website front end and UI design (<a href="https://kaifinn.com/taa">kaifinn.com</a>): feed, articles, messaging, music and templates.</li>
+            <li>Developed the Personal Assistant (PA) mobile app with Flutter and Dart, and oversaw the mobile team's work.</li>
+            <li>Researched the UI of apps like Naver and Xianyu, and designed Kaifinn mobile screens in Figma.</li>
+            <li>Performed QA testing on mobile and the Kaifinn feed (<a href="https://kaifinn.com/feed">kaifinn.com/feed</a>), reporting issues before release.</li>
+          </ul>
+        </div>
+      </article>
+      <article class="job">
+        <div class="when"><b>Jan 2026 – Jul 2026</b>6 months</div>
+        <div>
+          <h3>Software Developer Intern</h3>
+          <div class="co">Otres Technologies</div>
+          <ul><li>Completed the internship with a certificate of completion and was promoted to Junior Developer.</li></ul>
+        </div>
+      </article>
+      <div class="mini">
+        <div><b>Chief Bank</b><span>Practical training · 2025</span></div>
+        <div><b>First Cambodia</b><span>Practical training · 2025</span></div>
+        <div><b>Superior Med Hospital</b><span>Customer service</span></div>
+        <div><b>BELTEI Group</b><span>Academic office and tour leader volunteer</span></div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="skills">
+    <p class="k">03 / Skills</p>
+    <h2>My <span>toolkit</span></h2>
+    <p class="sub">The languages, frameworks and tools I use at work and in my own projects.</p>
+    <div class="skills" id="skillGrid"></div>
+  </section>
+
+  <section id="work">
+    <p class="k">04 / Selected work</p>
+    <h2>Featured <span>projects</span></h2>
+    <p class="sub">Full-stack apps I built from scratch, and mobile app screens I designed in Figma.</p>
+    <div class="figs" style="margin-top:8px"><div class="uih"><span class="pill" style="margin:0">Figma · mobile app UI</span><span class="hint">Hover to pause</span></div><div class="fmq" aria-label="Mobile app screens I designed in Figma"><div class="ftrack"><figure><img alt="Home feed screen" src="images/figma-home-feed.webp"><figcaption>Home feed</figcaption></figure><figure><img alt="Courses screen" src="images/figma-courses.webp"><figcaption>Courses</figcaption></figure><figure><img alt="Case studies screen" src="images/figma-case-studies.webp"><figcaption>Case studies</figcaption></figure><figure><img alt="Music screen" src="images/figma-music.webp"><figcaption>Music</figcaption></figure><figure><img alt="Discover screen" src="images/figma-discover.webp"><figcaption>Discover</figcaption></figure><figure><img alt="Chats screen" src="images/figma-chats.webp"><figcaption>Chats</figcaption></figure><figure><img alt="Quotes screen" src="images/figma-quotes.webp"><figcaption>Quotes</figcaption></figure><figure><img alt="Articles screen" src="images/figma-articles.webp"><figcaption>Articles</figcaption></figure><figure><img alt="Profile screen" src="images/figma-profile.webp"><figcaption>Profile</figcaption></figure><figure><img alt="Games screen" src="images/figma-games.webp"><figcaption>Games</figcaption></figure><div class="dup" aria-hidden="true"><figure><img alt="" data-a="Home feed screen" src="images/figma-home-feed.webp"><figcaption>Home feed</figcaption></figure><figure><img alt="" data-a="Courses screen" src="images/figma-courses.webp"><figcaption>Courses</figcaption></figure><figure><img alt="" data-a="Case studies screen" src="images/figma-case-studies.webp"><figcaption>Case studies</figcaption></figure><figure><img alt="" data-a="Music screen" src="images/figma-music.webp"><figcaption>Music</figcaption></figure><figure><img alt="" data-a="Discover screen" src="images/figma-discover.webp"><figcaption>Discover</figcaption></figure><figure><img alt="" data-a="Chats screen" src="images/figma-chats.webp"><figcaption>Chats</figcaption></figure><figure><img alt="" data-a="Quotes screen" src="images/figma-quotes.webp"><figcaption>Quotes</figcaption></figure><figure><img alt="" data-a="Articles screen" src="images/figma-articles.webp"><figcaption>Articles</figcaption></figure><figure><img alt="" data-a="Profile screen" src="images/figma-profile.webp"><figcaption>Profile</figcaption></figure><figure><img alt="" data-a="Games screen" src="images/figma-games.webp"><figcaption>Games</figcaption></figure></div></div></div></div>
+    <div class="feat" id="feat"></div>
+  </section>
+
+  <section id="projects">
+    <p class="k">05 / GitHub</p>
+    <h2>More on <span>GitHub</span></h2>
+    <p class="sub">Real websites I rebuilt to practise layout, components and responsive design.</p>
+    <div class="repos" id="repos"></div>
+  </section>
+
+  <section id="education">
+    <p class="k">06 / Education</p>
+    <h2>Learning and <span>training</span></h2>
+    <div class="edu">
+      <div class="uni"><figure class="uimg"><img src="images/beltei-exam.webp" alt="Mit taking an exam at BELTEI International University" loading="lazy"><figcaption>Exam day at BELTEI</figcaption></figure><small>Bachelor of Information Technology</small><h3>BELTEI International University</h3><p>Faculty of Information Technology and Science, Phnom Penh. Programming, databases, web and mobile development.</p><span>2024 – Present · Year 3</span></div>
+      <div class="train">
+        <div><b>Otres Technologies</b><span>Internship certificate · 2026</span></div>
+        <div><b>Chief Bank</b><span>Practical training · 2025</span></div>
+        <div><b>First Cambodia</b><span>Practical training · 2025</span></div>
+        <div><b>Languages</b><span>Khmer · English · Chinese</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div id="contact" class="contact">
+    <div>
+      <p class="k">07 / Contact</p>
+      <h2>Let's build something <span>together.</span></h2>
+      <p>I'm open to developer and UI design roles. Send me an email and I'll reply with my CV and references.</p>
+      <button class="btn a" id="copy" type="button" style="min-height:52px;padding:0 26px;font-size:16px">Copy my email</button>
+      <div id="msg" aria-live="polite"></div>
+    </div>
+    <div class="cards" id="cards"></div>
+  </div>
+
+  <footer class="foot"><span><b>Mit Sensonita</b> · Junior Full-Stack Developer &amp; UI Designer</span><span>© 2026 · Phnom Penh, Cambodia</span></footer>
+</main>
+
+<script src="js/script.js"></script>
+</body>
+</html>
