@@ -214,6 +214,10 @@ header{position:relative}
 /* responsive */
 @media (max-width:1020px){.links{display:none}.menu{display:grid;place-items:center}.links.show{display:flex;position:absolute;top:66px;left:max(3vw,12px);right:max(3vw,12px);flex-direction:column;border-radius:16px;padding:8px;background:#11131b;border:1px solid var(--line2)}.links.show a{padding:12px 14px}.feat,.repos{grid-template-columns:repeat(2,minmax(0,1fr))}.mini,.socials{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:860px){.hero,.about,.kf,.edu,.contact{grid-template-columns:minmax(0,1fr)}.photo{justify-self:center;width:min(82%,360px);margin:8px 0 24px}.job{grid-template-columns:minmax(0,1fr);gap:10px}.skills{grid-template-columns:minmax(0,1fr)}}
+.cv4{background:linear-gradient(140deg,#155e75,#6366f1)}
+.feat{grid-template-columns:repeat(2,minmax(0,1fr))}
+.jimg{display:block;width:100%;max-width:190px;aspect-ratio:4/3;object-fit:cover;object-position:68% 40%;border-radius:14px;margin-top:16px;border:1px solid var(--line2);box-shadow:0 10px 26px rgba(0,0,0,.35)}
+@media (max-width:860px){.jimg{max-width:160px;margin-top:10px}}
 @media (max-width:600px){.feat,.repos,.cards,.socials{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.dev{height:310px}.ph{width:128px}.t1{left:-3%}.t2{right:-3%}.tag{font-size:13px;padding:7px 10px}.bar .btn{display:none}.facts{gap:20px}.facts b{font-size:22px}}
 
 /* ---------- effects ---------- */
